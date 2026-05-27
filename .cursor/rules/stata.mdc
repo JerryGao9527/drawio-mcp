@@ -1,0 +1,19 @@
+---
+description: Stata house style for production code
+globs: *.do,*.ado
+alwaysApply: false
+---
+
+When writing or editing Stata (`.do`/`.ado`), follow the house style:
+
+- Use `inrange()` / `inlist()` instead of chained `>=`/`<=`; guard missing
+  values when filtering (`& !missing(x)`).
+- Give every generated variable an explicit storage type and display `format`.
+- Do not use `capture confirm` per variable; validate once with
+  `assert`/`isid`/`describe`.
+- Verify a file path once, at the point of read/write; use one root macro +
+  relative paths.
+- Create macros only when reused; prefer locals; no stray one-off globals.
+
+For full guidance (header boilerplate, labeling, validation, readability), use
+the `stata-production-code` skill.

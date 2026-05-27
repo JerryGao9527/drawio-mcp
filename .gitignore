@@ -1,40 +1,10 @@
-# Dependencies
-node_modules/
-
-# Build output
-dist/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
+# Stata logs and temp files
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+*.smcl
+~$*
 
-# Environment
-.env
-.env.local
-.env.*.local
+# Data files (uncomment if datasets should not be committed)
+# *.dta
 
-# Test coverage
-coverage/
-
-# Package manager locks (keep one, usually package-lock.json)
-yarn.lock
-pnpm-lock.yaml
-
-# TypeScript cache
-*.tsbuildinfo
-
-# Claude Code
-.claude/
+# OS cruft
+.DS_Store
